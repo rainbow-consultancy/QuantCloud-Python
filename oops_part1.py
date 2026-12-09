@@ -29,11 +29,11 @@ class Bank:
 
 
 abinay = Bank("Abhinay")
-# print(abinay.name)
-# print(abinay.__balance)
-# abinay.deposit(10_000)
-# abinay.deposit(5_000)
-# abinay.withdraw(2_000)
-# print(abinay.show_balance())
+print(abinay.name)
+print(abinay.__balance)
+abinay.deposit(10_000)
+abinay.deposit(5_000)
+abinay.withdraw(2_000)
+print(abinay.show_balance())
 print(abinay.show_interest())
 
